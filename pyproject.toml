@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eda-workflow"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.4.0,<3", "openpyxl>=3.1.5,<4"]
+
+[project.scripts]
+easyeda-mcp = "eda_workflow.mcp_server:main"
+easyeda-check = "eda_workflow.environment:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+eda_workflow = ["*.js"]

@@ -1,0 +1,9 @@
+# Copy this file to a project-specific TOML and replace every ${...} placeholder.
+cli_path = 'lceda-pro.exe'
+allowed_root = '${PROJECT_ALLOWED_ROOT}'
+project_path = '${PROJECT_FILE}'
+data_root = '${WORKFLOW_ROOT}'
+data_directory = '${WORKFLOW_DATA_DIRECTORY}'
+expected_project_uuid = ''
+timeout_seconds = 90
+invoke_timeout_ms = 60000
